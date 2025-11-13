@@ -1,0 +1,19 @@
+database:
+  url: "sqlite:///./biblioteca.db"
+  echo: false
+
+logging:
+  level: "INFO"
+  file: "logs/biblioteca.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+biblioteca:
+  max_emprestimos: 3
+  dias_emprestimo: 14
+  multa_dia: 1.5
+
+api:
+  title: "Sistema de Gerenciamento de Biblioteca"
+  version: "1.0.0"
+  description: "API REST para gerenciamento de biblioteca"
+
